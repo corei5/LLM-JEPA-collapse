@@ -1,6 +1,8 @@
 # Collapse Without Convergence
 
-> **Collapsed Inside, Monoculture Outside: Shared Fine-Tuning Rather Than Representational Collapse in LLM-JEPA Homogenizes Language Models**
+Code, data and results for the paper
+
+> **Collapse Without Convergence: A Pre-Registered Study of Representation and Output Homogenization in 19 Language Models**
 
 LLM-JEPA adds a JEPA term to language-model fine-tuning: the embedding of a question is trained to predict the
 embedding of its answer. The term is minimised when every input is mapped to the same vector. This repository
@@ -46,10 +48,34 @@ measures what happens when it is: inside the model (representations), across mod
 ├── results/             aggregated results of all runs of the paper (the input of every figure)
 ├── figures/             all paper figures (PDF + PNG)
 ├── datasets/            the seven datasets (train/test) and their SHA-256 sums
-└── tests/               CPU unit tests (tiny random models, no GPU needed)
+├── tests/               CPU unit tests (tiny random models, no GPU needed); tests/package/ for llm_jepa
+├── llm_jepa/            the same method as an installable Python package (see PACKAGE.md)
+├── examples/            examples for the package
+└── pyproject.toml       makes the repository installable with pip
 ```
 
-## Installation
+## Use it as a Python package
+
+To apply LLM-JEPA or JEPA-VE to your own data and models, without the experiment scripts:
+
+```bash
+pip install git+https://github.com/corei5/LLM-JEPA-collapse.git
+llm-jepa presets
+llm-jepa train --preset jepa-ve --model Qwen/Qwen2-1.5B-Instruct --train-file train.jsonl --output-dir runs/jepa_ve
+llm-jepa diagnose --run runs/jepa_ve --data test.jsonl      # did the JEPA term collapse?
+```
+
+```python
+from llm_jepa import TrainConfig, JepaTrainer
+JepaTrainer(TrainConfig.from_preset("jepa-ve", model="Qwen/Qwen2-1.5B-Instruct",
+                                    train_file="train.jsonl", output_dir="runs/jepa_ve")).train()
+```
+
+Six objectives (SFT, the published recipe, JEPA-VE, VICReg-only, EMA-only, InfoNCE), any Hugging Face chat model,
+several data formats, LoRA or full fine-tuning, and evaluation, diversity and collapse diagnostics.
+See [PACKAGE.md](PACKAGE.md). The rest of this README is about reproducing the paper.
+
+## Installation (reproducing the paper)
 
 Python 3.11 and a CUDA GPU for training. The analysis and figures run on a CPU.
 
@@ -210,7 +236,8 @@ re-downloads a missing file from a pinned commit and verifies all checksums.
 
 ```bibtex
 @inproceedings{collapse-without-convergence,
-  title     = {Collapsed Inside, Monoculture Outside: Shared Fine-Tuning Rather Than Representational Collapse in LLM-JEPA Homogenizes Language Models},
+  title     = {Collapse Without Convergence: A Pre-Registered Study of Representation and Output
+               Homogenization in 19 Language Models},
   author    = {Anonymous},
   booktitle = {Under review},
   year      = {2027}
