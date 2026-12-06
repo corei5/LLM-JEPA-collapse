@@ -1,0 +1,11 @@
+# Python 3.11. Install torch first for your CUDA version, e.g.
+#   pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu128
+torch==2.8.0
+transformers==4.57.6
+peft==0.17.1
+accelerate==1.15.0
+safetensors==0.8.0
+huggingface_hub==0.36.2
+numpy==2.0.2
+matplotlib==3.11.2
+scikit-learn==1.9.1
