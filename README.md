@@ -1,8 +1,7 @@
 # Collapse Without Convergence
 
-Code, data and results for the paper
 
-> **Collapse Without Convergence: A Pre-Registered Study of Representation and Output Homogenization in 19 Language Models**
+> **Collapsed Inside, Monoculture Outside: Shared Fine-Tuning Rather Than Representational Collapse in LLM-JEPA Homogenizes Language Models**
 
 LLM-JEPA adds a JEPA term to language-model fine-tuning: the embedding of a question is trained to predict the
 embedding of its answer. The term is minimised when every input is mapped to the same vector. This repository
