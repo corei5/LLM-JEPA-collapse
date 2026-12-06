@@ -1,0 +1,14 @@
+# RQ2 collapse regime map: published recipe vs SFT across learning rates (Synth pilot split, no collapse guard).
+# Format: EXPERIMENT RUN_NAME STAGE DATASET [src/train.py arguments]. Run with scripts/run_experiment.sh.
+phase1 synth_static_lr1e-5 pilot synth --arm static --lam 1 --k 1 --lr 1e-5 --seed 82
+phase1 synth_sft_lr1e-5 pilot synth --arm sft --lr 1e-5 --seed 82
+phase1 synth_static_lr2e-5 pilot synth --arm static --lam 1 --k 1 --lr 2e-5 --seed 82
+phase1 synth_sft_lr2e-5 pilot synth --arm sft --lr 2e-5 --seed 82
+phase1 synth_static_lr4e-5 pilot synth --arm static --lam 1 --k 1 --lr 4e-5 --seed 82
+phase1 synth_sft_lr4e-5 pilot synth --arm sft --lr 4e-5 --seed 82
+phase1 synth_static_lr8e-5 pilot synth --arm static --lam 1 --k 1 --lr 8e-5 --seed 82
+phase1 synth_sft_lr8e-5 pilot synth --arm sft --lr 8e-5 --seed 82
+phase1 synth_static_lr2e-4 pilot synth --arm static --lam 1 --k 1 --lr 2e-4 --seed 82
+phase1 synth_sft_lr2e-4 pilot synth --arm sft --lr 2e-4 --seed 82
+phase1 synth_static_lr4e-4 pilot synth --arm static --lam 1 --k 1 --lr 4e-4 --seed 82
+phase1 synth_sft_lr4e-4 pilot synth --arm sft --lr 4e-4 --seed 82

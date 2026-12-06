@@ -1,0 +1,20 @@
+key	hf_id	family	architecture	size_tier
+qwen2_1.5b	Qwen/Qwen2-1.5B-Instruct	Qwen2	transformer	S
+qwen3_1.7b	Qwen/Qwen3-1.7B	Qwen3	transformer	S
+qwen3_4b	Qwen/Qwen3-4B	Qwen3	transformer	M
+qwen3_8b	Qwen/Qwen3-8B	Qwen3	transformer	L
+llama32_1b	unsloth/Llama-3.2-1B-Instruct	Llama 3	transformer	S
+llama32_3b	unsloth/Llama-3.2-3B-Instruct	Llama 3	transformer	M
+llama31_8b	unsloth/Llama-3.1-8B-Instruct	Llama 3	transformer	L
+olmo2_1b	allenai/OLMo-2-0425-1B-Instruct	OLMo 2	transformer	S
+olmo2_7b	allenai/OLMo-2-1124-7B-Instruct	OLMo 2	transformer	L
+olmo2_13b	allenai/OLMo-2-1124-13B-Instruct	OLMo 2	transformer	L
+granite33_2b	ibm-granite/granite-3.3-2b-instruct	Granite	transformer	S
+granite42_3b	ibm-granite/granite-4.2-3b	Granite	transformer	M
+granite42_8b	ibm-granite/granite-4.2-8b	Granite	transformer	L
+smol2_360m	HuggingFaceTB/SmolLM2-360M-Instruct	SmolLM	transformer	S
+smol2_1.7b	HuggingFaceTB/SmolLM2-1.7B-Instruct	SmolLM	transformer	S
+smol3_3b	HuggingFaceTB/SmolLM3-3B	SmolLM	transformer	M
+lfm2_350m	LiquidAI/LFM2-350M	Liquid LFM2	conv-attention hybrid	S
+lfm2_1.2b	LiquidAI/LFM2-1.2B	Liquid LFM2	conv-attention hybrid	S
+lfm2_2.6b	LiquidAI/LFM2-2.6B	Liquid LFM2	conv-attention hybrid	M

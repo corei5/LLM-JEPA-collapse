@@ -1,0 +1,6 @@
+# RQ3 InfoNCE-JEPA with a negatives queue (pilot).
+# Format: EXPERIMENT RUN_NAME STAGE DATASET [src/train.py arguments]. Run with scripts/run_experiment.sh.
+phase4a synth_nce_lr2e-5_s82 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --jepa_loss infonce --nce_bank 256 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 82
+phase4a synth_nce_lr1e-4_s82 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --jepa_loss infonce --nce_bank 256 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
+phase4a turk_nce_lr2e-5_s82 pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --jepa_loss infonce --nce_bank 256 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 82
+phase4a turk_nce_lr1e-4_s82 pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --jepa_loss infonce --nce_bank 256 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82

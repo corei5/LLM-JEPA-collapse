@@ -1,0 +1,7 @@
+# Quick end-to-end check of every arm (40 steps each, about 10 minutes on one GPU).
+# Format: EXPERIMENT RUN_NAME STAGE DATASET [src/train.py arguments]. Run with scripts/run_experiment.sh.
+smoke synth_sft pilot synth --arm sft --lr 1e-4 --max_steps 40 --sched cosine --warmup_frac 0.05
+smoke synth_static pilot synth --arm static --lam 1 --k 1 --lr 1e-4 --max_steps 40
+smoke synth_vic_asuser pilot synth --arm jepa --lam 1 --k 1 --view_format as_user --views_dropout off --lam_vic 0.1 --lr 1e-4 --max_steps 40 --sched cosine --warmup_frac 0.05
+smoke synth_vicema_full full synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --ema_m 0.996 --pred_mlp 1024 --lr 1e-4 --max_steps 40 --sched cosine --warmup_frac 0.05
+smoke turk_nce_L14mean pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --ema_m 0.996 --pred_mlp 1024 --jepa_loss infonce --nce_bank 256 --layer 14 --pool mean --lr 1e-4 --max_steps 40

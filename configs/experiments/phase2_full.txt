@@ -1,0 +1,38 @@
+# RQ3 test stage: the selected configuration of every arm on the full training set, Synth and Turk, 3 seeds.
+# Format: EXPERIMENT RUN_NAME STAGE DATASET [src/train.py arguments]. Run with scripts/run_experiment.sh.
+phase2 synth_sft_lr1e-4_full_s82 full synth --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
+phase2 synth_sft_lr1e-4_full_s23 full synth --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 23
+phase2 synth_sft_lr1e-4_full_s37 full synth --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 37
+phase2 synth_sft_lr3e-4_full_s82 full synth --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 82
+phase2 synth_sft_lr3e-4_full_s23 full synth --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 23
+phase2 synth_sft_lr3e-4_full_s37 full synth --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 37
+phase2 synth_static_lr1e-4_full_s82 full synth --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
+phase2 synth_static_lr1e-4_full_s23 full synth --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 23
+phase2 synth_static_lr1e-4_full_s37 full synth --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 37
+phase2 synth_static_lr3e-4_full_s82 full synth --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 82
+phase2 synth_static_lr3e-4_full_s23 full synth --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 23
+phase2 synth_static_lr3e-4_full_s37 full synth --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 37
+phase2 synth_vicema_lr1e-4_full_s82 full synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
+phase2 synth_vicema_lr1e-4_full_s23 full synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 23
+phase2 synth_vicema_lr1e-4_full_s37 full synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 37
+phase2 synth_vicema_lr3e-4_full_s82 full synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 82
+phase2 synth_vicema_lr3e-4_full_s23 full synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 23
+phase2 synth_vicema_lr3e-4_full_s37 full synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 37
+phase2 turk_sft_lr3e-4_full_s82 full turk --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 82
+phase2 turk_sft_lr3e-4_full_s23 full turk --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 23
+phase2 turk_sft_lr3e-4_full_s37 full turk --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 37
+phase2 turk_sft_lr1e-4_full_s82 full turk --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
+phase2 turk_sft_lr1e-4_full_s23 full turk --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 23
+phase2 turk_sft_lr1e-4_full_s37 full turk --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 37
+phase2 turk_static_lr3e-4_full_s82 full turk --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 82
+phase2 turk_static_lr3e-4_full_s23 full turk --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 23
+phase2 turk_static_lr3e-4_full_s37 full turk --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 37
+phase2 turk_static_lr1e-4_full_s82 full turk --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
+phase2 turk_static_lr1e-4_full_s23 full turk --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 23
+phase2 turk_static_lr1e-4_full_s37 full turk --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 37
+phase2 turk_vicema_lr3e-4_full_s82 full turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 82
+phase2 turk_vicema_lr3e-4_full_s23 full turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 23
+phase2 turk_vicema_lr3e-4_full_s37 full turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 37
+phase2 turk_vicema_lr1e-4_full_s82 full turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
+phase2 turk_vicema_lr1e-4_full_s23 full turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 23
+phase2 turk_vicema_lr1e-4_full_s37 full turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 37

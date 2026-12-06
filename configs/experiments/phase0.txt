@@ -1,0 +1,14 @@
+# RQ1 replication: published recipe vs SFT on Qwen2-1.5B-Instruct, Synth and Turk, original settings, 3 seeds.
+# Format: EXPERIMENT RUN_NAME STAGE DATASET [src/train.py arguments]. Run with scripts/run_experiment.sh.
+phase0 synth_sft_s82 full synth --arm sft --lr 2e-4 --seed 82
+phase0 synth_static_s82 full synth --arm static --lam 0.5 --k 1 --lr 2e-4 --seed 82
+phase0 synth_sft_s23 full synth --arm sft --lr 2e-4 --seed 23
+phase0 synth_static_s23 full synth --arm static --lam 0.5 --k 1 --lr 2e-4 --seed 23
+phase0 synth_sft_s37 full synth --arm sft --lr 2e-4 --seed 37
+phase0 synth_static_s37 full synth --arm static --lam 0.5 --k 1 --lr 2e-4 --seed 37
+phase0 turk_sft_s82 full turk --arm sft --lr 4e-4 --seed 82
+phase0 turk_static_s82 full turk --arm static --lam 2 --k 0 --lr 4e-4 --seed 82
+phase0 turk_sft_s23 full turk --arm sft --lr 4e-4 --seed 23
+phase0 turk_static_s23 full turk --arm static --lam 2 --k 0 --lr 4e-4 --seed 23
+phase0 turk_sft_s37 full turk --arm sft --lr 4e-4 --seed 37
+phase0 turk_static_s37 full turk --arm static --lam 2 --k 0 --lr 4e-4 --seed 37

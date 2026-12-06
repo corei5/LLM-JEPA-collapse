@@ -1,0 +1,74 @@
+# RQ3 pilot: SFT, published recipe, JEPA-V and JEPA-VE at three learning rates, 3 seeds (selection on pilot validation).
+# Format: EXPERIMENT RUN_NAME STAGE DATASET [src/train.py arguments]. Run with scripts/run_experiment.sh.
+phase2 synth_sft_lr2e-5_s82 pilot synth --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 82
+phase2 synth_sft_lr2e-5_s23 pilot synth --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 23
+phase2 synth_sft_lr2e-5_s37 pilot synth --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 37
+phase2 synth_sft_lr1e-4_s82 pilot synth --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
+phase2 synth_sft_lr1e-4_s23 pilot synth --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 23
+phase2 synth_sft_lr1e-4_s37 pilot synth --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 37
+phase2 synth_sft_lr3e-4_s82 pilot synth --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 82
+phase2 synth_sft_lr3e-4_s23 pilot synth --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 23
+phase2 synth_sft_lr3e-4_s37 pilot synth --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 37
+phase2 synth_static_lr2e-5_s82 pilot synth --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 82
+phase2 synth_static_lr2e-5_s23 pilot synth --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 23
+phase2 synth_static_lr2e-5_s37 pilot synth --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 37
+phase2 synth_static_lr1e-4_s82 pilot synth --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
+phase2 synth_static_lr1e-4_s23 pilot synth --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 23
+phase2 synth_static_lr1e-4_s37 pilot synth --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 37
+phase2 synth_static_lr3e-4_s82 pilot synth --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 82
+phase2 synth_static_lr3e-4_s23 pilot synth --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 23
+phase2 synth_static_lr3e-4_s37 pilot synth --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 37
+phase2 synth_vic_lr2e-5_s82 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 82
+phase2 synth_vic_lr2e-5_s23 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 23
+phase2 synth_vic_lr2e-5_s37 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 37
+phase2 synth_vic_lr1e-4_s82 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
+phase2 synth_vic_lr1e-4_s23 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 23
+phase2 synth_vic_lr1e-4_s37 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 37
+phase2 synth_vic_lr3e-4_s82 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 82
+phase2 synth_vic_lr3e-4_s23 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 23
+phase2 synth_vic_lr3e-4_s37 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 37
+phase2 synth_vicema_lr2e-5_s82 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 82
+phase2 synth_vicema_lr2e-5_s23 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 23
+phase2 synth_vicema_lr2e-5_s37 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 37
+phase2 synth_vicema_lr1e-4_s82 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
+phase2 synth_vicema_lr1e-4_s23 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 23
+phase2 synth_vicema_lr1e-4_s37 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 37
+phase2 synth_vicema_lr3e-4_s82 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 82
+phase2 synth_vicema_lr3e-4_s23 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 23
+phase2 synth_vicema_lr3e-4_s37 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 37
+phase2 turk_sft_lr2e-5_s82 pilot turk --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 82
+phase2 turk_sft_lr2e-5_s23 pilot turk --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 23
+phase2 turk_sft_lr2e-5_s37 pilot turk --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 37
+phase2 turk_sft_lr1e-4_s82 pilot turk --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
+phase2 turk_sft_lr1e-4_s23 pilot turk --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 23
+phase2 turk_sft_lr1e-4_s37 pilot turk --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 37
+phase2 turk_sft_lr3e-4_s82 pilot turk --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 82
+phase2 turk_sft_lr3e-4_s23 pilot turk --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 23
+phase2 turk_sft_lr3e-4_s37 pilot turk --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 37
+phase2 turk_static_lr2e-5_s82 pilot turk --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 82
+phase2 turk_static_lr2e-5_s23 pilot turk --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 23
+phase2 turk_static_lr2e-5_s37 pilot turk --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 37
+phase2 turk_static_lr1e-4_s82 pilot turk --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
+phase2 turk_static_lr1e-4_s23 pilot turk --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 23
+phase2 turk_static_lr1e-4_s37 pilot turk --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 37
+phase2 turk_static_lr3e-4_s82 pilot turk --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 82
+phase2 turk_static_lr3e-4_s23 pilot turk --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 23
+phase2 turk_static_lr3e-4_s37 pilot turk --arm static --lam 1 --k 1 --view_format paper --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 37
+phase2 turk_vic_lr2e-5_s82 pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 82
+phase2 turk_vic_lr2e-5_s23 pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 23
+phase2 turk_vic_lr2e-5_s37 pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 37
+phase2 turk_vic_lr1e-4_s82 pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
+phase2 turk_vic_lr1e-4_s23 pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 23
+phase2 turk_vic_lr1e-4_s37 pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 37
+phase2 turk_vic_lr3e-4_s82 pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 82
+phase2 turk_vic_lr3e-4_s23 pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 23
+phase2 turk_vic_lr3e-4_s37 pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 37
+phase2 turk_vicema_lr2e-5_s82 pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 82
+phase2 turk_vicema_lr2e-5_s23 pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 23
+phase2 turk_vicema_lr2e-5_s37 pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 2e-5 --seed 37
+phase2 turk_vicema_lr1e-4_s82 pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
+phase2 turk_vicema_lr1e-4_s23 pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 23
+phase2 turk_vicema_lr1e-4_s37 pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 37
+phase2 turk_vicema_lr3e-4_s82 pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 82
+phase2 turk_vicema_lr3e-4_s23 pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 23
+phase2 turk_vicema_lr3e-4_s37 pilot turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 37

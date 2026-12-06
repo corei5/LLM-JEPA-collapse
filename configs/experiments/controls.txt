@@ -1,0 +1,20 @@
+# RQ3 controls: shuffled question-answer pairs, JEPA on half the steps, SFT with twice the steps.
+# Format: EXPERIMENT RUN_NAME STAGE DATASET [src/train.py arguments]. Run with scripts/run_experiment.sh.
+controls synth_shuffled_s82 full synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --shuffle_pairs --lr 1e-4 --seed 82
+controls synth_lossdrop_s82 full synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --jepa_ratio 0.5 --lr 1e-4 --seed 82
+controls synth_sft_2x_s82 full synth --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --epochs 8 --lr 1e-4 --seed 82
+controls synth_shuffled_s23 full synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --shuffle_pairs --lr 1e-4 --seed 23
+controls synth_lossdrop_s23 full synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --jepa_ratio 0.5 --lr 1e-4 --seed 23
+controls synth_sft_2x_s23 full synth --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --epochs 8 --lr 1e-4 --seed 23
+controls synth_shuffled_s37 full synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --shuffle_pairs --lr 1e-4 --seed 37
+controls synth_lossdrop_s37 full synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --jepa_ratio 0.5 --lr 1e-4 --seed 37
+controls synth_sft_2x_s37 full synth --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --epochs 8 --lr 1e-4 --seed 37
+controls turk_shuffled_s82 full turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --shuffle_pairs --lr 3e-4 --seed 82
+controls turk_lossdrop_s82 full turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --jepa_ratio 0.5 --lr 3e-4 --seed 82
+controls turk_sft_2x_s82 full turk --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --epochs 8 --lr 3e-4 --seed 82
+controls turk_shuffled_s23 full turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --shuffle_pairs --lr 3e-4 --seed 23
+controls turk_lossdrop_s23 full turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --jepa_ratio 0.5 --lr 3e-4 --seed 23
+controls turk_sft_2x_s23 full turk --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --epochs 8 --lr 3e-4 --seed 23
+controls turk_shuffled_s37 full turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --shuffle_pairs --lr 3e-4 --seed 37
+controls turk_lossdrop_s37 full turk --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --jepa_ratio 0.5 --lr 3e-4 --seed 37
+controls turk_sft_2x_s37 full turk --arm sft --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --epochs 8 --lr 3e-4 --seed 37

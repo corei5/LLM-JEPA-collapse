@@ -1,0 +1,6 @@
+# RQ3 JEPA weight lambda (pilot).
+# Format: EXPERIMENT RUN_NAME STAGE DATASET [src/train.py arguments]. Run with scripts/run_experiment.sh.
+lambda synth_vicema_lam0.25_s82 pilot synth --arm jepa --lam 0.25 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
+lambda synth_vicema_lam4_s82 pilot synth --arm jepa --lam 4 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
+lambda turk_vicema_lam0.25_s82 pilot turk --arm jepa --lam 0.25 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 82
+lambda turk_vicema_lam4_s82 pilot turk --arm jepa --lam 4 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 3e-4 --seed 82

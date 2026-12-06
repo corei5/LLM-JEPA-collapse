@@ -1,0 +1,6 @@
+# VICReg variance x covariance weights for JEPA-VE (Synth pilot split).
+# Format: EXPERIMENT RUN_NAME STAGE DATASET [src/train.py arguments]. Run with scripts/run_experiment.sh.
+vicsweep synth_vicema_v0.04_c0.001_s82 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.04 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
+vicsweep synth_vicema_v0.04_c0.01_s82 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.04 --lam_cov 0.01 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
+vicsweep synth_vicema_v0.1_c0.001_s82 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.001 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
+vicsweep synth_vicema_v0.1_c0.01_s82 pilot synth --arm jepa --lam 1 --k 1 --views_dropout off --lam_vic 0.1 --lam_cov 0.01 --view_format paper --ema_m 0.996 --pred_mlp 1024 --kill_after 1000 --sched cosine --warmup_frac 0.05 --lr_min 1e-6 --lr 1e-4 --seed 82
