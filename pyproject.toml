@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-jepa-kit"
+dynamic = ["version"]
+description = "Fine-tune language models with a JEPA term (LLM-JEPA, JEPA-VE, VICReg, EMA, InfoNCE) and measure whether it collapses"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+keywords = ["llm", "jepa", "fine-tuning", "lora", "representation-learning", "vicreg", "collapse"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.1",
+    "transformers>=4.45",
+    "peft>=0.13",
+    "numpy>=1.23",
+]
+
+[project.optional-dependencies]
+hf = ["datasets>=2.14"]
+yaml = ["pyyaml>=6"]
+parquet = ["pandas>=1.5", "pyarrow>=12"]
+all = ["datasets>=2.14", "pyyaml>=6", "pandas>=1.5", "pyarrow>=12"]
+dev = ["pytest>=7", "pyyaml>=6"]
+
+[project.scripts]
+llm-jepa = "llm_jepa.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/corei5/LLM-JEPA-collapse"
+Repository = "https://github.com/corei5/LLM-JEPA-collapse"
+
+[tool.setuptools.dynamic]
+version = { attr = "llm_jepa.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["llm_jepa*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/package"]
