@@ -1,0 +1,12 @@
+# llm-jepa train --config examples/jepa_ve.yaml
+preset: jepa-ve
+model: qwen3_1.7b                 # an alias from `llm-jepa models`, or any Hugging Face id
+train_file: hf:openai/gsm8k:main  # or a local .jsonl / .csv / .parquet file
+question_field: question
+answer_field: answer
+output_dir: runs/gsm8k_jepa_ve
+lr: 1.0e-4
+epochs: 4
+max_length: 768
+seed: 82
+stop_on_collapse_after: 1000      # stop if the JEPA term still collapses
